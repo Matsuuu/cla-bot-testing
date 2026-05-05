@@ -1,3 +1,3 @@
 # cla-bot-testing
 
-Foo
+Repository for testing out the CLA bot functionality
